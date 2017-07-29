@@ -1,1 +1,2 @@
-This project was created as part of a HPI bachelor's seminar.
+This project was created as part of a HPI bachelor's seminar.<br>
+It was build by [@deeps96](https://github.com/deeps96), [@FWirtz](https://github.com/FWirtz), [@Blubl](https://github.com/Blubl), [@zhamanakov](https://github.com/zhamanakov) and [@dkipping](https://github.com/dkipping) and is now maintained by the [@OpenHPI](https://github.com/openHPI)-Team.
