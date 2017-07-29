@@ -1,0 +1,1 @@
+This project was created as part of a HPI bachelor's seminar.
