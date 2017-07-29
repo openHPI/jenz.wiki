@@ -26,7 +26,4 @@ Besteht aus einem Carousel von Course-Cards. Zeigt die aktuellen und angekündig
 Eine Karte, die zu einem Kurs das Bild, den Titel, die Authoren sowie einen Anrisstext anzeigt. Beim Klick auf diese wird ein QR-Code zur Kursseite angezeigt.
 
 ### Reviews
-Ein Slider, der Recommodations von Nutzern u.ä. je nach ausgewählter Plattform anzeigt.
-
-## Development
-Once you have installed the dependencies, you can start a development server by running `npm start`.
+Ein Slider, der Recommendations von Nutzern u.ä. je nach ausgewählter Plattform anzeigt.
