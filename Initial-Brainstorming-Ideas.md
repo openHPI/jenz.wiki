@@ -1,3 +1,5 @@
+Diese Komponenten können wir uns prinzipiell vorstellen:
+
 Weltkarte­ als Kugel
 - Dreht sich
 - Bei klick geht auf zu landkarte, rein zoomen etc
