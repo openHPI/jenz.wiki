@@ -34,7 +34,7 @@ Diese Komponenten können wir uns prinzipiell vorstellen:
 
 ## Meinungen von Usern
 
-## Sonstiges:
+## Sonstiges
 - Stichworte – Facts
 - Eventuell auch FunFacts
 - Sprachauswahl
