@@ -1,1 +1,2 @@
-Welcome to the jenz wiki!
+This wiki documents the `Jenz`-Project in greater detail in the **german** language.<br>
+You can find [information about the used components](https://github.com/openHPI/jenz/wiki/Overall-Architecture) here and also get [insights into our Ideation Phase](https://github.com/openHPI/jenz/wiki/Initial-Brainstorming-Ideas).
